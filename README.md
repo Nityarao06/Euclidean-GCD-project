@@ -58,4 +58,4 @@ GCD(48, 18) = 6
 
 ## Author
 
-Your Name - 1st Year B.Tech, Your College
+B.Nitya - 3rd Year B.Tech, Geethanjali College of Engineering and Technology
